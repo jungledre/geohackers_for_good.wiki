@@ -1,0 +1,18 @@
+Welcome to the geohackers_for_good wiki!
+
+# Scenarios
+
+## New Amazonian Resident Sarah
+Sarah is a new resident to Seattle, she has a first job offer at Amazon.com, and is trying to figure out an apartment place to live in Seattle.  She is from the mid-west with a car and has heard bad things about the commute in Seattle.  She would like to know how bad the commute is from potential neighborhoods to SouthLake union. 
+
+As she is new to the area she needs to know the general commute from a neighborhood.  
+
+Sarah likes simple clean designs, and a quick answer to her question.  
+
+## Consultant Katie
+Katie is relocating to Seattle, with a job downtown.  She does not have a car, and is open to bike and bus options.  Her employer provided her with an option of a bus card or a Pronto Bike membership.  She would like to figure out how convenient would this be for her work.  Picking an apartment and knowing the cost of her commute, and know what bike racks are along the way, and where the closest pronto bike is to her house/work.
+
+## Married with Kids Paul
+Paul is a current resident of Issaquah, and is hoping to move for more space for the kids and better value.  He works in downtown bellevue, and is deciding between Snoqualmie and a community on the I-405 corridor.  He would like to know how bad the commute is from those areas.  He is looking to buy a house.
+
+Paul is familiar with the area, but so busy.  He is looking for some quick answers.
