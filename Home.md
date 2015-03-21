@@ -30,3 +30,7 @@ https://communities.socrata.com/Community-Resources/Pronto-Bike-Share-Stations/r
 Paul is a current resident of Issaquah, and is hoping to move for more space for the kids and better value.  He works in downtown bellevue, and is deciding between Snoqualmie and a community on the I-405 corridor.  He would like to know how bad the commute is from those areas.  He is looking to buy a house.
 
 Paul is familiar with the area, but so busy.  He is looking for some quick answers.
+
+One Bus Away API
+
+WSDOT Traffic volumes by hour.  
