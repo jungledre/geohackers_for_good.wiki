@@ -3,13 +3,17 @@ Welcome to the geohackers_for_good wiki!
 # Customer Questions from Hackpad:
 
 ## Problem to solve
-We are solving the new resident problem, and how they determine where to live in Seattle based on their work location by commute time.  We provide them with options besides the car to encourage a car-free or car-sharing community.  
+We are solving the problem that a new Seattle transplant encounters: "I have heard the traffic is pretty bad in Seattle, where should I live in my work is here _____."  
+
+How can a new resident to Seattle/King County determine where to live based on price and time of commute.  
 
 ## Has that problem been validated by experts or sample users? 
-We spoke to the CTO of Seattle Matt
+Seattle will add 120,000 people and 115,000 jobs between now and 2035 – an increase of 20% population and a 23% in jobs over today.  
+
+The problem is finding a place for those new residents, while taking advantage of the existing infrastructure.
 
 ## Would the project either benefit a broad cross-section of the community or directly address the needs of underserved populations
-This project would serve a broad cross-section of the new community to Seattle
+This project would serve a broad cross-section of the new residents moving to Seattle
 
 # Scenarios
 
