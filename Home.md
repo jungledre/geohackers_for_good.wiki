@@ -1,5 +1,16 @@
 Welcome to the geohackers_for_good wiki!
 
+# Customer Questions from Hackpad:
+
+## Problem to solve
+We are solving the new resident problem, and how they determine where to live in Seattle based on their work location by commute time.  We provide them with options besides the car to encourage a car-free or car-sharing community.  
+
+## Has that problem been validated by experts or sample users? 
+We spoke to the CTO of Seattle Matt
+
+## Would the project either benefit a broad cross-section of the community or directly address the needs of underserved populations
+This project would serve a broad cross-section of the new community to Seattle
+
 # Scenarios
 
 ## New Amazonian Resident Sarah
@@ -9,9 +20,9 @@ As she is new to the area she needs to know the general commute from a neighborh
 
 Sarah likes simple clean designs, and a quick answer to her question.  
 
-Imagine a new seattle resident that is car free!
+Imagine a new seattle resident that is car free!  Sarah might be open to bus, bike, and car-sharing after seeing the commute data.
 
-Potential Data sets?
+## Potential Data sets
 
 Trip Table PRSC: https://communities.socrata.com/Community-Resources/Trip-tables-OMX-Format-PSRC/gm82-zagr?
 
