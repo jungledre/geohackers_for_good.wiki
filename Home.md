@@ -10,7 +10,9 @@ As she is new to the area she needs to know the general commute from a neighborh
 Sarah likes simple clean designs, and a quick answer to her question.  
 
 Potential Data sets?
+
 Trip Table PRSC: https://communities.socrata.com/Community-Resources/Trip-tables-OMX-Format-PSRC/gm82-zagr?
+
 2011 Traffic Flows : https://communities.socrata.com/Community-Resources/2011-Traffic-Flow-Counts/4jvk-z328?
 
 ## Consultant Katie
