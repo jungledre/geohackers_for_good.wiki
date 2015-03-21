@@ -30,6 +30,8 @@ Trip Table PRSC: https://communities.socrata.com/Community-Resources/Trip-tables
 
 Travel time: https://www.walkscore.com/professional/travel-time-api.php
 
+# Old Scenarios
+
 ## Consultant Katie
 Katie is relocating to Seattle, with a job downtown.  She does not have a car, and is open to bike and bus options.  Her employer provided her with an option of a bus card or a Pronto Bike membership.  She would like to figure out how convenient would this be for her work.  Picking an apartment and knowing the cost of her commute, and know what bike racks are along the way, and where the closest pronto bike is to her house/work.
 
