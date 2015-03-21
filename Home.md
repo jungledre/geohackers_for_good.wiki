@@ -5,7 +5,7 @@ Welcome to the geohackers_for_good wiki!
 ## New Amazonian Resident Sarah
 Sarah is a new resident to Seattle, she has a first job offer at Amazon.com, and is trying to figure out an apartment place to live in Seattle.  She is from the mid-west with a car and has heard bad things about the commute in Seattle.  She would like to know how bad the commute is from potential neighborhoods to SouthLake union. 
 
-As she is new to the area she needs to know the general commute from a neighborhood.  
+As she is new to the area she needs to know the general commute from a neighborhood.  Perhaps figure out if she does not need a car. 
 
 Sarah likes simple clean designs, and a quick answer to her question.  
 
@@ -27,7 +27,7 @@ Pronto stations:
 https://communities.socrata.com/Community-Resources/Pronto-Bike-Share-Stations/rsib-fvg5?
 
 ## Married with Kids Paul
-Paul is a current resident of Issaquah, and is hoping to move for more space for the kids and better value.  He works in downtown bellevue, and is deciding between Snoqualmie and a community on the I-405 corridor.  He would like to know how bad the commute is from those areas.  He is looking to buy a house.
+Paul is a current resident of Issaquah, and is hoping to move for more space for the kids and better value.  He works in downtown bellevue, and is deciding between Snoqualmie and a community on the I-405 corridor.  He would like to know how bad the commute is from those areas.  He is looking to buy a house and will stick to a car or carpool.
 
 Paul is familiar with the area, but so busy.  He is looking for some quick answers.
 
