@@ -12,6 +12,8 @@ Sarah likes simple clean designs, and a quick answer to her question.
 ## Consultant Katie
 Katie is relocating to Seattle, with a job downtown.  She does not have a car, and is open to bike and bus options.  Her employer provided her with an option of a bus card or a Pronto Bike membership.  She would like to figure out how convenient would this be for her work.  Picking an apartment and knowing the cost of her commute, and know what bike racks are along the way, and where the closest pronto bike is to her house/work.
 
+Katie thinks biking, bus or walking is preferred.
+
 ## Married with Kids Paul
 Paul is a current resident of Issaquah, and is hoping to move for more space for the kids and better value.  He works in downtown bellevue, and is deciding between Snoqualmie and a community on the I-405 corridor.  He would like to know how bad the commute is from those areas.  He is looking to buy a house.
 
