@@ -20,6 +20,12 @@ Katie is relocating to Seattle, with a job downtown.  She does not have a car, a
 
 Katie thinks biking, bus or walking is preferred.
 
+Pronto API: 
+https://communities.socrata.com/Community-Resources/Pronto-API/fd5d-stpx?
+
+Pronto stations:
+https://communities.socrata.com/Community-Resources/Pronto-Bike-Share-Stations/rsib-fvg5?
+
 ## Married with Kids Paul
 Paul is a current resident of Issaquah, and is hoping to move for more space for the kids and better value.  He works in downtown bellevue, and is deciding between Snoqualmie and a community on the I-405 corridor.  He would like to know how bad the commute is from those areas.  He is looking to buy a house.
 
